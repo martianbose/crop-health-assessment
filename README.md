@@ -1,3 +1,7 @@
+## Overview
+
+This repository presents an end-to-end pattern recognition and machine learning framework for automated tomato foliar pathology classification across six PlantVillage categories (Healthy, Bacterial Spot, Early Blight, Late Blight, Septoria Leaf Spot, and Leaf Mold). It benchmarks a compact 12-dimensional handcrafted descriptor pipeline (6 GLCM texture features and 6 RGB channel mean/std statistics) against a 3-block CustomCropCNN trained on 224x224 RGB tensors, alongside a Streamlit diagnostic interface and supporting coursework documentation.
+
 ## System Architecture
 
 ```mermaid
