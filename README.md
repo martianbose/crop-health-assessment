@@ -1,3 +1,19 @@
+## System Architecture
+
+```mermaid
+flowchart LR
+    A["PlantVillage Tomato Images (N=330)"] --> B["Resize 224x224 & Stratified 70/15/15 Split"]
+    B --> C["12-D Features: 6 GLCM + 6 RGB Stats"]
+    B --> D["ImageNet Tensor + Train Augmentations"]
+    C --> E["SVM (RBF: 94.00%) & RF (92.00%)"]
+    D --> F["CustomCropCNN (3-Block: 90.00%)"]
+    F --> G["Streamlit Diagnostic App"]
+```
+
+## System Architecture
+
+![System Architecture](assets/system_architecture.png)
+
 # Crop Health Assessment Using Pattern Recognition and Machine Learning
 
 Six-class PlantVillage tomato foliar pathology classifier comparing 12-D handcrafted features (6 GLCM + 6 RGB stats) against a 3-block CustomCropCNN.
